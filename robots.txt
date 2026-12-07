@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://jimwang418.github.io//sitemap.xml
+Sitemap: https://junxiang-wang.com/sitemap.xml
