@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-dVRK digital twin was accepted to present at [ISMR 2025](https://ismr.gatech.edu/2025/2025-welcome) in Atlanta! ([code <i class="fab fa-github"></i>](https://github.com/LCSR-CIIS/dvrk_digital_twin_teleoperation), [paper <i class="fas fa-file"></i>](/assets/pdf/a_digital_twin_for_telesurgery_under_intermittent_communication.pdf))
+[A Digital Twin for Telesurgery under Intermittent Communication](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11025988) was accepted to present at [ISMR 2025](https://ismr.gatech.edu/2025/2025-welcome) in Atlanta! ([code <i class="fab fa-github"></i>](https://github.com/LCSR-CIIS/dvrk_digital_twin_teleoperation), [paper <i class="fas fa-file"></i>](/assets/pdf/a_digital_twin_for_telesurgery_under_intermittent_communication.pdf))

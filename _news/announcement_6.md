@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-BRIDGE, our bidirectional human-robot communication system, was accepted to [HRI 2026](https://humanrobotinteraction.org/2026/) in Edinburgh, UK! ([paper <i class="fas fa-file"></i>](/assets/pdf/bidirectional_communication.pdf), [code coming soon <i class="fab fa-github"></i>](https://github.com/RCHI-Lab/)!)
+[BRIDGE: Bidirectional Human-Robot Communication for Physical Human-Robot Interaction](https://bidir-comm.github.io/) was accepted to [HRI 2026](https://humanrobotinteraction.org/2026/) in Edinburgh, UK! ([paper <i class="fas fa-file"></i>](/assets/pdf/bidirectional_communication.pdf), [code coming soon <i class="fab fa-github"></i>](https://github.com/RCHI-Lab/)!)

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our voice assistant study with older adults was published in [TACCESS](https://dl.acm.org/journal/taccess)!
+[Situated Understanding of Errors in Older Adults’ Interactions with Voice Assistants: A Month-Long, In-Home Study](https://dl.acm.org/doi/full/10.1145/3796236) was published in [TACCESS](https://dl.acm.org/journal/taccess)!

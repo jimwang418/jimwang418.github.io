@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-BRIDGE was nominated for **Best Paper Award** at [HRI 2026](https://humanrobotinteraction.org/2026/)!
+[BRIDGE: Bidirectional Human-Robot Communication for Physical Human-Robot Interaction](https://bidir-comm.github.io/) was nominated for **Best Paper Award** at [HRI 2026](https://humanrobotinteraction.org/2026/)!

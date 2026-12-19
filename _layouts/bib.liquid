@@ -80,6 +80,22 @@
         {% assign author_is_self = false %}
         {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
         {%- assign author_last_html = author.last | regex_replace: '([*∗†‡§¶‖&^]+)', '<sup>\1</sup>' -%}
+        {%- comment -%}
+          Display-only author marks: author_marks={Kim=†, Wu=†} adds a superscript after
+          each matching last name. The field is in filtered_bibtex_keywords, so the
+          BibTeX shown on the site stays clean.
+        {%- endcomment -%}
+        {%- if entry.author_marks -%}
+          {%- assign mark_pairs = entry.author_marks | split: ',' -%}
+          {%- for pair in mark_pairs -%}
+            {%- assign mark_kv = pair | split: '=' -%}
+            {%- assign mark_name = mark_kv[0] | strip -%}
+            {%- if mark_name == author_last_name -%}
+              {%- assign mark_symbol = mark_kv[1] | strip -%}
+              {%- assign author_last_html = author_last_html | append: '<sup>' | append: mark_symbol | append: '</sup>' -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
         {% if site.scholar.last_name contains author_last_name %}
           {% if site.scholar.first_name contains author.first %}
             {% assign author_is_self = true %}

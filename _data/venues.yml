@@ -29,6 +29,14 @@
   url: https://humanrobotinteraction.org/2026/
   color: "#2C4363"
 
+"HRI 2027":
+  url: https://humanrobotinteraction.org/2027/
+  color: "#2C4363"
+
 "TACCESS":
   url: https://dl.acm.org/journal/taccess
   color: "#0B5B6E"
+
+"ICLR 2027":
+  url: https://iclr.cc/Conferences/2027
+  color: "#6D7B0F"
